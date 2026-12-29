@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Locate My Phone</string>
+    <string name="subtitle">Agar phone kho jaye, isi code wala SMS kisi doosre number se bhejo — tumhe turant Google Maps location SMS mein wapas mil jayegi.</string>
+
+    <string name="label_secret_code">Secret Code</string>
+    <string name="hint_secret_code">e.g. FINDME123</string>
+    <string name="btn_save_code">Save Code</string>
+
+    <string name="label_armed">Enable (Armed)</string>
+    <string name="hint_armed">Jab tak ON hai, matching SMS aane par app turant location bhej dega. Jab chaho OFF kar sakte ho.</string>
+
+    <string name="btn_grant_permissions">Grant SMS + Location Permissions</string>
+    <string name="btn_battery_optimization">Allow Background (Ignore Battery Optimization)</string>
+
+    <string name="status_template">SMS/Location permissions: %1$s | Location permission: %2$s | Battery optimization ignored: %3$s</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <string name="toast_enter_code">Pehle ek secret code likho</string>
+    <string name="toast_code_saved">Code saved!</string>
+    <string name="toast_battery_already_ok">Already allowed to run in background</string>
+
+    <string name="notification_channel_name">Locate My Phone</string>
+    <string name="notification_text">Active — listening for the location SMS command</string>
+</resources>
