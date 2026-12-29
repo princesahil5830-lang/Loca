@@ -1,6 +1,5 @@
 name: Build APK
 
-# Jab bhi is repo mein code push hoga, GitHub khud APK bana dega.
 on:
   push:
     branches: [ main, master ]
@@ -18,9 +17,6 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
